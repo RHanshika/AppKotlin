@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- You can add customizations here if needed, like:
+        <item name="colorPrimary">@color/your_primary_color</item>
+        <item name="colorSecondary">@color/your_secondary_color</item>
+        etc. -->
+    </style>
+
+</resources>
